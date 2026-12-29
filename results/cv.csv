@@ -1,0 +1,3 @@
+Model,CV RMSE
+Baseline Random Forest,308876.07011271495
+Tuned Random Forest,325125.2756477824
